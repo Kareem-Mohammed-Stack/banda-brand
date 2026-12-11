@@ -1,78 +1,49 @@
-﻿# Banda Brand
+# Banda Brand: Shopify Theme
 
-**Project type:** Shopify Online Store theme
+Theme source for the Banda Brand store.
 
-## Project Overview
+**Status:** source code only (no public storefront).
 
-This repository contains the source files for the **Banda Brand** project. It is organized for Shopify storefront development and customization, with the goal of keeping theme components maintainable and reusable.
+## Built with
 
-## Live Store
+- Liquid
+- OS 2.0 sections
+- Base theme: Beauty by LuminTheme (Online Store 2.0), customised
 
-Not provided — add the verified live store URL.
+## Theme at a glance
 
-> Confirm that the URL above is the correct public storefront before sharing this repository.
+| Sections | Snippets | Templates |
+|---|---|---|
+| 92 | 131 | 0 |
 
-## Technology Stack
+> Note: the `templates/` folder is not committed to this repository, so this copy of the theme is incomplete.
 
-- Shopify Liquid templates
-- HTML and CSS
-- JavaScript for storefront interactions
-- Shopify JSON templates and theme configuration
-- Shopify CLI for local development and preview
+## Structure
 
-## Project Structure
+```
+assets/     CSS, JavaScript and images
+config/     theme settings schema and data
+layout/     theme.liquid and other layouts
+locales/    translations
+sections/   Online Store 2.0 sections
+snippets/   reusable Liquid partials
+templates/  JSON page templates
+```
 
-Typical Shopify theme directories include:
+## Local development
 
-| Directory | Purpose |
-|---|---|
-| ssets/ | CSS, JavaScript, images, fonts, and other static assets |
-| config/ | Theme settings and configuration schema |
-| layout/ | Main theme layout files |
-| locales/ | Translation and language resources |
-| sections/ | Configurable storefront sections |
-| snippets/ | Reusable Liquid components |
-| 	emplates/ | Page templates and JSON template definitions |
+Requires [Shopify CLI](https://shopify.dev/docs/api/shopify-cli) and access to a Shopify store.
 
-The exact directories available depend on this project's implementation.
+```bash
+shopify theme dev --store <your-store>.myshopify.com      # local preview with hot reload
+shopify theme check                                     # lint Liquid and JSON
+shopify theme push --unpublished                        # upload as a new unpublished theme
+```
 
-## Local Development
+Changes are previewed on an unpublished theme before going live.
 
-1. Install Git and Shopify CLI.
-2. Open this project directory in a terminal.
-3. Authenticate with Shopify CLI using shopify auth login.
-4. Connect to the appropriate development store with authorization.
-5. Start a local preview using shopify theme dev.
-6. Review the storefront in the preview URL provided by Shopify CLI.
+## Author
 
-Use a development store or unpublished theme for testing. Verify the target store and theme before running commands that upload or publish changes.
+**Kareem Mohamed**, Shopify Developer & Front-End Developer
 
-## Customization Guide
-
-- Update storefront appearance through the relevant assets and section styles.
-- Modify reusable UI components in snippets/.
-- Edit page structure in sections/, 	emplates/, and layout/.
-- Check theme settings in config/ before changing defaults.
-- Test changes on desktop and mobile, including navigation, product options, cart interactions, and checkout handoff where applicable.
-
-## Quality Checklist
-
-- [ ] Confirm the live store URL.
-- [ ] Preview desktop and mobile layouts.
-- [ ] Test navigation and collection links.
-- [ ] Test product variants and add-to-cart behavior.
-- [ ] Check browser console errors.
-- [ ] Confirm no private credentials or customer data are committed.
-- [ ] Validate changes in a development theme before publishing.
-
-## Security
-
-Never commit API tokens, passwords, private keys, customer data, or confidential business information. Store secrets in an approved secret manager or local environment variables that are excluded from Git.
-
-## Repository Maintenance
-
-Use descriptive commit messages and review changes before pushing. Keep dependencies, theme settings, and documentation up to date as the project evolves.
-
----
-Documentation generated for the Banda Brand project.
-
+[Portfolio](https://kareem-mohammed-stack.github.io/Karieemmohamed/) · [LinkedIn](https://www.linkedin.com/in/kareem-mohamed-00b921356/) · [GitHub](https://github.com/Kareem-Mohammed-Stack) · [CV (PDF)](https://github.com/Kareem-Mohammed-Stack/professional-cv/raw/main/Kareem_Mohamed_CV.pdf)
